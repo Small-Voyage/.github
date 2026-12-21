@@ -14,7 +14,9 @@ The site is built to be read by machines as well as people:
 
 ## Projects
 
-Packages and open data drawn from smallvoyage.com will be listed here as they are released.
+- **[django-llmstxt](https://github.com/Small-Voyage/django-llmstxt)**: llms.txt files, Markdown versions of pages and the llmstxt.org discovery links for Django sites. Taken out of the code that serves smallvoyage.com's own llms.txt.
+
+More packages and open data drawn from smallvoyage.com will be listed here as they are released.
 
 ## Links
 
