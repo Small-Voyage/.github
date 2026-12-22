@@ -15,6 +15,7 @@ The site is built to be read by machines as well as people:
 ## Projects
 
 - **[django-llmstxt](https://github.com/Small-Voyage/django-llmstxt)**: llms.txt files, Markdown versions of pages and the llmstxt.org discovery links for Django sites. Taken out of the code that serves smallvoyage.com's own llms.txt.
+- **[uk-english](https://github.com/Small-Voyage/uk-english)**: American to British English spelling for prose, Markdown and HTML, as a Python library, a command and a pre-commit hook. It keeps smallvoyage.com in British English.
 - **[turkey-travel-places](https://github.com/Small-Voyage/turkey-travel-places)**: an open dataset of places to visit in Turkey (name, type, region, coordinates, verified Wikidata id) as CSV and JSON, CC BY 4.0. Described at [smallvoyage.com/open-data/](https://www.smallvoyage.com/open-data/).
 
 More packages and open data drawn from smallvoyage.com will be listed here as they are released.
